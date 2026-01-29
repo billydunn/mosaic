@@ -81,10 +81,15 @@ ui <- fluidPage(
                If you want to choose your own prediction threshold, or are applying MoSAIC to a curated population where the prevalence may be higher than in an 
                unselected population, we recommend choosing to return a probability, rather than a class prediction.")),
         h4("How can I make predictions on lots of CBC values?"),
-        p(HTML("If you want to use MoSAIC on a spreadsheet or data frame of values, we recommend downloading the model directly (see: ) and following the instructions 
-               for how to run the model in R.")),
+        p(HTML("If you want to use MoSAIC on a spreadsheet or data frame of values, we recommend downloading the model directly (<a href='https://github.com/billydunn/mosaic' target='_blank'>available here</a>) 
+               and following the instructions for how to run the model in R.")),
         h4("Important disclaimer"),
         p(HTML("MoSAIC has not been clinically validated. We make it available as a research tool - it should never be used to guide clinical decision making.")),
+        h4("Contact the author"),
+        p("If you have any questions or want to collaborate, feel free to e-mail me (Dr William Dunn) at ",
+          tags$a("wd289@cam.ac.uk", 
+                 href = "mailto:wd289@cam.ac.uk?subject=MoSAIC%20Question"),
+          "."),
         h5("Citations"),
         tags$ul(
           tags$li(HTML("Dunn WG et al. (2026), The prevalence and clinical significance of clonal monocytosis, <em>In revision</em>")),
